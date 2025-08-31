@@ -54,6 +54,11 @@ To achieve this project, we divided it on multiple part :
 5 - linking the Basic Authentication to the frontend 
 6 - Integration of JWT to our app 
 
+## Demonstration : 
+
+
+https://github.com/user-attachments/assets/f956fe3d-cd21-41c3-82cd-b5084f18de55
+
 
 
 
